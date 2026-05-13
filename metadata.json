@@ -1,0 +1,8 @@
+{
+  "name": "MAPTOP Laptops",
+  "description": "Premium, ultra-modern, high-converting responsive website for a laptop sales company.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
